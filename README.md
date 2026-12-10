@@ -3,18 +3,18 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 01 December 2026 - To: 08 December 2026
+From: 02 December 2026 - To: 09 December 2026
 
-Total Time: 30 hrs 45 mins
+Total Time: 29 hrs 8 mins
 
-TypeScript     4 hrs 13 mins         >>>----------------------   13.75 %
-HTML           3 hrs 13 mins         >>>----------------------   10.47 %
-YAML           1 hr 48 mins          >------------------------   05.89 %
-Text           1 hr 47 mins          >------------------------   05.80 %
-Ruby           1 hr 35 mins          >------------------------   05.17 %
-Haskell        57 mins               >------------------------   03.10 %
-JSON           56 mins               >------------------------   03.06 %
-CSS            44 mins               >------------------------   02.40 %
+TypeScript   6 hrs 8 mins          >>>>>--------------------   21.05 %
+YAML         2 hrs 6 mins          >>-----------------------   07.23 %
+HTML         1 hr 54 mins          >>-----------------------   06.54 %
+Text         1 hr 47 mins          >>-----------------------   06.12 %
+CSS          1 hr 41 mins          >------------------------   05.82 %
+Ruby         1 hr 14 mins          >------------------------   04.24 %
+JSON         36 mins               >------------------------   02.08 %
+JavaScript   19 mins               -------------------------   01.14 %
 ```
 
 <!--END_SECTION:waka-->
