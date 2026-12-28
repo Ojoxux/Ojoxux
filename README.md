@@ -1,4 +1,4 @@
-## 🟣 𝙈𝙮 𝙎𝙩𝙖𝙩𝙪𝙨
+## 𝙎𝙩𝙖𝙩𝙪𝙨
 
 <!--START_SECTION:waka-->
 
@@ -19,7 +19,7 @@ CSS            44 mins               -------------------------   01.28 %
 
 <!--END_SECTION:waka-->
 
-## 💜 𝙈𝙮 𝙁𝙖𝙫𝙤𝙧𝙞𝙩𝙚
+## 𝙁𝙖𝙫𝙤𝙧𝙞𝙩𝙚
 
 <div style="display: flex; align-items: center; gap: 20px;">
   <img src="assets/img/Reo-Mikage.gif" width="350" style="box-shadow: 0 0 20px #bf91f3;" />
